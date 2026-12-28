@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T16:30:49.939Z",
+  "generated_at": "2026-12-28T17:23:43.856Z",
   "items": {
     "problem:15": {
       "kind": "problem",
@@ -258,6 +258,19 @@
       "path": "math/0030-ml-workflow-basics",
       "first_solved_at": "2026-12-28T16:30:49.249Z",
       "last_pushed_at": "2026-12-28T16:30:49.249Z"
+    },
+    "lab:3d26c3f9-cb73-4ab1-bc4d-86cfab2af6d1": {
+      "kind": "lab",
+      "id": "3d26c3f9-cb73-4ab1-bc4d-86cfab2af6d1",
+      "title": "Split the Data Honestly and Beat a Baseline",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/labs/3d26c3f9-cb73-4ab1-bc4d-86cfab2af6d1",
+      "path": "labs/3d26c3f9-cb73-4ab1-bc4d-86cfab2af6d1-split-the-data-honestly-and-beat-a-baseline",
+      "first_solved_at": "2026-12-28T17:23:43.067Z",
+      "last_pushed_at": "2026-12-28T17:23:43.067Z",
+      "language": "python",
+      "lines": 27
     }
   }
 }
