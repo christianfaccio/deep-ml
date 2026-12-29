@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**22** solved · 19 problems · 2 labs · 1 math · 0 intuition
+**23** solved · 19 problems · 3 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -38,6 +38,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [PyTorch: Build a Complete Training Loop](https://www.deep-ml.com/labs/13) | easy | 2026-12-28 | [solution](labs/0013-pytorch-build-a-complete-training-loop) |
 | [Split the Data Honestly and Beat a Baseline](https://www.deep-ml.com/labs/3d26c3f9-cb73-4ab1-bc4d-86cfab2af6d1) | easy | 2026-12-28 | [solution](labs/3d26c3f9-cb73-4ab1-bc4d-86cfab2af6d1-split-the-data-honestly-and-beat-a-baseline) |
+| [Design Your Own Tabular Classifier](https://www.deep-ml.com/labs/35) | medium | 2026-12-29 | [solution](labs/0035-design-your-own-tabular-classifier) |
 
 ## Math
 
