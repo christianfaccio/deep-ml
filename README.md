@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**24** solved · 19 problems · 3 labs · 2 math · 0 intuition
+**25** solved · 19 problems · 3 labs · 3 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -45,6 +45,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [ML Workflow Basics](https://www.deep-ml.com/math-problems/30) | easy | 2026-12-28 | [solution](math/0030-ml-workflow-basics) |
+| [Bias–Variance Decomposition](https://www.deep-ml.com/math-problems/39) | medium | 2027-01-01 | [solution](math/0039-bias-variance-decomposition) |
 | [Optimization: Convexity and Critical Points](https://www.deep-ml.com/math-problems/6) | medium | 2026-12-29 | [solution](math/0006-optimization-convexity-and-critical-points) |
 
 ---
